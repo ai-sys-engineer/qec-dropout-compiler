@@ -1,0 +1,39 @@
+{
+ "frozen_at": "2026-12-23T21:12:16",
+ "pins": {
+  "compiler_v2_1.py": "785e9af92e6ab248b08b6be61dc267855265f4961f6560403ccac0241f7f1a36",
+  "family_C/bench_generators.py": "4f0d2cfe11ef79892abba7d88c44f23cb08ea1343092b317803264f569ef5563",
+  "family_C/circuit_conventions.py": "1e2d80a4901e69c433b2547f979929acb0f035ccb545df4367489f0be435980f",
+  "family_C/codes.py": "8c0f455af96f4c6d619fe1123345673f94427c7922d0827278da89200b31f3ac",
+  "family_C/compiler.py": "d549b2db056b6f1ce82df99a23a9ce9c2e021f6a7a468c5cfe93bbf940f569ad",
+  "family_C/detector_completeness_gate.py": "ee948622e59ce0e36f418efafac267b0ad89580a62706e9cf0e7dc55edd99c34",
+  "family_C/fair_verifier.py": "9fe00b8adb159828e995df681034c7085a462b8b4fc475e6f08308f415ac41c4",
+  "family_C/r8_common.py": "3fe248fd9075cb8c34ef98b4409504c2c817ad861f5286ea45b5f1d718eb7087",
+  "family_C/r8_summarize.py": "bac61f86a809e1183b6465f513259e699187bd182c2e96c21492e213f739d5e4",
+  "family_C/verifier.py": "74a31490f9545686beaa2e26d1ef072a917d757d6c2d1af3332f5f36e71d0df2",
+  "generate_maps.py": "55defe6bf4674f1861aa139f100f07f83b73562dd8599b3069800011a2f18ec9",
+  "r8_common.py": "a30b305c28b832598afb8c4db7d56be1e3453ce0a54b1e72bcaa82a573b9ece1",
+  "r8_vm_decode_one.py": "7d0e0538a13532095f2020ff82d4ac0cdc9a68e18ceeb84ea213fa840763a427",
+  "qec_lib/__init__.py": "1302de3f5d3525ec2971ff500dbbfab1c1f7b0c877c4accd0da9bf716ea0ef2d",
+  "qec_lib/base_partitions.json": "ba7064b4a0438461d2e14f09f4ade4b80fd8210f6df0c9461708ed02a8179333",
+  "qec_lib/bench_generators.py": "a54e7de92e38cb8463051ec4ee1f302a8b19a151682e2280c059fd34d45c4101",
+  "qec_lib/body_completeness.py": "0d5b9e2542c9d45763fd8f9e97eebdc3974b64ce9ef4f8d7b09d716433c360df",
+  "qec_lib/circuit_conventions.py": "a3abc2c352d1dbca4aed231284e9dcca3ed70a001f1318ab65321000c7cc6771",
+  "qec_lib/codes.py": "208f98714776767e7b67d4390ea6faf15b6a591793f4ff0d9c4b22f4603f9173",
+  "qec_lib/detector_completeness_gate.py": "7747f947ce54a9d30dfe12683aca43225eeee101851f38dc68cf91814d51d721",
+  "qec_lib/fair_verifier.py": "8b8470d709eeb17fd48064cb6cc1f092f08ab7be5f1d0ce1bb4938a32306a1ad",
+  "qec_lib/fast_scoring.py": "375419c56f96c6f23f3dc978aee85da733d4b305b325f4570e6eebd0972199a2",
+  "qec_lib/primitives.py": "546a943efeae2a350d727b5e342ed1da99783788d6fdce2ce2a714d60518bcb8"
+ },
+ "certify_script_sha256": [
+  "684c850a5c1e8bed85ca6221e9a70cbe5f743286893324350c0ba000005fb5c8"
+ ],
+ "versions": {
+  "ldpc": "2.4.1",
+  "numpy": "2.5.5",
+  "ortools": "9.15.6755",
+  "stim": "1.16.0"
+ },
+ "cpu": "Intel(R) Core(TM) i5-4210U CPU @ 1.70GHz",
+ "practice_map_seed": 2026122301
+}

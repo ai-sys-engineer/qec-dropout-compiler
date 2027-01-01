@@ -1,0 +1,242 @@
+{
+  "description": "Original (as-tested) vs. released SHA-256 provenance manifest covering every shipped source module and benchmark data file. Source-file cleanups removed historical/internal comments and docstrings with AST-verified equivalence; raw cloud result JSONs had VM and container hostname fields replaced with neutral labels ('gcp-n2-highcpu-32' / 'laptop') with zero numerical changes.",
+  "archived_cloud_output_tarballs_excluded": {
+    "r8_cloud_outputs.tar.gz": "a14ef5180b0acf20a222543bf7a8ac9a143118538c2477bccbe41a51df0dc0e2",
+    "r8_b42_stage3_outputs.tar.gz": "220961bda3e700be3824f7349d7433dab08019bfd65f95ba87b05072c64c9dab"
+  },
+  "files": [
+    {
+      "released_path": "src/compiler.py",
+      "original_sha256": "d549b2db056b6f1ce82df99a23a9ce9c2e021f6a7a468c5cfe93bbf940f569ad",
+      "released_sha256": "9d27bd63a63971b9b90850489f73e2e4b4a1c81cf41ad7f76325efa983432aa8",
+      "byte_identical": false,
+      "transformation": "removed historical/internal project labels from docstrings and comments; AST-verified zero executable logic changes (original tested hash preserved in original_sha256)"
+    },
+    {
+      "released_path": "src/codes.py",
+      "original_sha256": "a82b649cfa87a3a1c2d541be17dc5d8d83dfd3cff7f37b68ed26c8ce352e7880",
+      "released_sha256": "8c0f455af96f4c6d619fe1123345673f94427c7922d0827278da89200b31f3ac",
+      "byte_identical": false,
+      "transformation": "removed hardcoded local bench path, added build_benchmark_code() and qubit-ID guard, replaced internal project label in module docstring; verified byte-identical circuit parity on archived bb144_r8_00"
+    },
+    {
+      "released_path": "src/bench_generators.py",
+      "original_sha256": null,
+      "released_sha256": "4f0d2cfe11ef79892abba7d88c44f23cb08ea1343092b317803264f569ef5563",
+      "byte_identical": false,
+      "transformation": "new standalone [[144,12,12]] gross-code demo generator (Bravyi et al. 2024 checks + repository 6-regular coupling graph)"
+    },
+    {
+      "released_path": "src/fair_verifier.py",
+      "original_sha256": "523af7722f295f2585cee285aa12edb48c230dae36517b304e44dcc4578748ff",
+      "released_sha256": "c6fdfc59cb7e2c7526addf4912864bc8ad5908ead12fd818f2a67f0a249aa043",
+      "byte_identical": false,
+      "transformation": "removed internal issue labels and local paths from docstrings and comments; AST-verified zero executable logic changes"
+    },
+    {
+      "released_path": "src/circuit_conventions.py",
+      "original_sha256": "1e2d80a4901e69c433b2547f979929acb0f035ccb545df4367489f0be435980f",
+      "released_sha256": "860a76b26c9e0575eb3caa6a02aba4a30ca530fe844eaadb92aad711f8c1e12f",
+      "byte_identical": false,
+      "transformation": "removed internal spec and issue labels from module docstring; AST-verified zero executable logic changes"
+    },
+    {
+      "released_path": "src/detector_completeness_gate.py",
+      "original_sha256": "ee948622e59ce0e36f418efafac267b0ad89580a62706e9cf0e7dc55edd99c34",
+      "released_sha256": "e6cc39bbb4cc32d4786865a6584514a123077982aa6ce0f231d7c6a36f4bcb16",
+      "byte_identical": false,
+      "transformation": "removed internal issue label from module docstring; AST-verified zero executable logic changes"
+    },
+    {
+      "released_path": "src/verifier.py",
+      "original_sha256": "74a31490f9545686beaa2e26d1ef072a917d757d6c2d1af3332f5f36e71d0df2",
+      "released_sha256": "ca3987c3d526c87ce2029b858e796c9a86aea27bafd71946fe49385974cbd6c6",
+      "byte_identical": false,
+      "transformation": "removed internal project and spec labels from module docstring; AST-verified zero executable logic changes"
+    },
+    {
+      "released_path": "src/r8_common.py",
+      "original_sha256": "a30b305c28b832598afb8c4db7d56be1e3453ce0a54b1e72bcaa82a573b9ece1",
+      "released_sha256": "3fe248fd9075cb8c34ef98b4409504c2c817ad861f5286ea45b5f1d718eb7087",
+      "byte_identical": false,
+      "transformation": "updated relative repo paths, removed unused private-pipeline pin constants, and reworded docstrings, comments and the seal-guard error message to drop internal labels; zero statistical-logic changes"
+    },
+    {
+      "released_path": "src/r8_summarize.py",
+      "original_sha256": "bac61f86a809e1183b6465f513259e699187bd182c2e96c21492e213f739d5e4",
+      "released_sha256": "73913b0ab6907cb4ed076394d31b688c5cb387186aae774d24d11ebe7e7a87e9",
+      "byte_identical": false,
+      "transformation": "removed internal project and issue labels from module docstring and two Markdown report headings in render_markdown(); AST-verified zero statistical-logic changes"
+    },
+    {
+      "released_path": "data/maps/R7_TRAIN_MANIFEST_SHA256.json",
+      "original_sha256": "e67210c8eb276732ad9abbfb7331139c47e7e97a5bf523dd0a30813be969762d",
+      "released_sha256": "deffd4a580c045d4d5ed025f8dacf1081744a11cb1869c2e32ee043ee2ee020c",
+      "byte_identical": false,
+      "transformation": "scrubbed local archive path prefix from spec field"
+    },
+    {
+      "released_path": "data/maps/R8_MANIFEST_SHA256.json",
+      "original_sha256": "ca33eb73d03e8f706468d3b3227662baacf52dc213eca71a3b69a5a26a6c47b7",
+      "released_sha256": "cd9e4510c6f17ac9e9912b0b7bea7531ee1144a60bea776148a482aedd68cab9",
+      "byte_identical": false,
+      "transformation": "scrubbed local archive path prefix from spec field"
+    },
+    {
+      "released_path": "results/blind_eval/raw_results.json",
+      "original_sha256": "6a4bca01bf5ee67a50f422d64bc4bb4446c3a3658ed2026b9a0b9925f66f3849",
+      "released_sha256": "11f3f9abec3ce7111ca95cd60df71d53cc66055d881f12186c96b34ffda3b6f5",
+      "byte_identical": false,
+      "hostnames_scrubbed": 202,
+      "transformation": "replaced 202 VM/container hostname values with neutral labels ('gcp-n2-highcpu-32' / 'laptop'); all numerical fields untouched"
+    },
+    {
+      "released_path": "results/blind_eval/sinter_results.csv",
+      "original_sha256": "cb0326260700776f434a5673df0230c0daf9e68003157c027b14cb9ef89253fc",
+      "released_sha256": "cb0326260700776f434a5673df0230c0daf9e68003157c027b14cb9ef89253fc",
+      "byte_identical": true,
+      "transformation": "byte-identical"
+    },
+    {
+      "released_path": "results/si1000_corrected/raw_results.json",
+      "original_sha256": "149ff1c9cf17418fd1cdcd2780130ddd7573bdb97510e599d3ee7ab007638f38",
+      "released_sha256": "d46ca34e841177af05df9d0d6a2863c832fe3cb5f7df84bbd905ded352883b68",
+      "byte_identical": false,
+      "hostnames_scrubbed": 82,
+      "transformation": "replaced 82 VM/container hostname values with neutral labels ('gcp-n2-highcpu-32' / 'laptop'); all numerical fields untouched"
+    },
+    {
+      "released_path": "results/si1000_corrected/sinter_results.csv",
+      "original_sha256": "1c07693ef7fc175576578cd45d47f1d2109f706b4073faed8519cf0c294eec34",
+      "released_sha256": "1c07693ef7fc175576578cd45d47f1d2109f706b4073faed8519cf0c294eec34",
+      "byte_identical": true,
+      "transformation": "byte-identical"
+    },
+    {
+      "released_path": "results/exact_distances_si1000.json",
+      "original_sha256": "86f6b013899853cc56bec64174aaa85364b8175219ba5a34840b5b2bced467c4",
+      "released_sha256": "86f6b013899853cc56bec64174aaa85364b8175219ba5a34840b5b2bced467c4",
+      "byte_identical": true,
+      "transformation": "byte-identical"
+    },
+    {
+      "released_path": "results/surface_d7.json",
+      "original_sha256": "9a1dd05fd7040974263465386bc7ba66b4705478dd9e69f046fbfe3fb158293c",
+      "released_sha256": "9a1dd05fd7040974263465386bc7ba66b4705478dd9e69f046fbfe3fb158293c",
+      "byte_identical": true,
+      "transformation": "byte-identical"
+    },
+    {
+      "released_path": "src/compiler_v2_1.py",
+      "original_sha256": "785e9af92e6ab248b08b6be61dc267855265f4961f6560403ccac0241f7f1a36",
+      "released_sha256": "8ab80619505fe3faa68a212c1f0760706895c6e088fa7196b0c822f6f8b3e742",
+      "byte_identical": false,
+      "transformation": "removed internal project labels, spec path, and development markers from docstrings and comments; AST-verified zero executable logic changes (original tested hash preserved in original_sha256)"
+    },
+    {
+      "released_path": "src/qec_lib/__init__.py",
+      "original_sha256": "1302de3f5d3525ec2971ff500dbbfab1c1f7b0c877c4accd0da9bf716ea0ef2d",
+      "released_sha256": "1c414fe1c0bba9837c836bd7f5ac44528db7e140c889a5044df6ad07b5d6ced7",
+      "byte_identical": false,
+      "transformation": "removed internal project label from module docstring; AST-verified zero executable logic changes"
+    },
+    {
+      "released_path": "src/qec_lib/base_partitions.json",
+      "original_sha256": "ba7064b4a0438461d2e14f09f4ade4b80fd8210f6df0c9461708ed02a8179333",
+      "released_sha256": "ba7064b4a0438461d2e14f09f4ade4b80fd8210f6df0c9461708ed02a8179333",
+      "byte_identical": true,
+      "transformation": "byte-identical helper library that v2.1 was frozen and tested with"
+    },
+    {
+      "released_path": "src/qec_lib/bench_generators.py",
+      "original_sha256": "a54e7de92e38cb8463051ec4ee1f302a8b19a151682e2280c059fd34d45c4101",
+      "released_sha256": "117a5cb6b24d365c0dc0c103e4b236607f18627508ad4b6336923b779c678855",
+      "byte_identical": false,
+      "transformation": "removed internal project label from module docstring; AST-verified zero executable logic changes"
+    },
+    {
+      "released_path": "src/qec_lib/body_completeness.py",
+      "original_sha256": "0d5b9e2542c9d45763fd8f9e97eebdc3974b64ce9ef4f8d7b09d716433c360df",
+      "released_sha256": "0d5b9e2542c9d45763fd8f9e97eebdc3974b64ce9ef4f8d7b09d716433c360df",
+      "byte_identical": true,
+      "transformation": "byte-identical helper library that v2.1 was frozen and tested with"
+    },
+    {
+      "released_path": "src/qec_lib/circuit_conventions.py",
+      "original_sha256": "a3abc2c352d1dbca4aed231284e9dcca3ed70a001f1318ab65321000c7cc6771",
+      "released_sha256": "10fb00a1d05d5bba56a1afaa949c3ce44382bb8e0d923ca980cfb460deb38669",
+      "byte_identical": false,
+      "transformation": "removed internal spec and issue labels from module docstring; AST-verified zero executable logic changes"
+    },
+    {
+      "released_path": "src/qec_lib/codes.py",
+      "original_sha256": "208f98714776767e7b67d4390ea6faf15b6a591793f4ff0d9c4b22f4603f9173",
+      "released_sha256": "b0fd990f2fca2e2e6c4db71e253dd0c723c6be0907b6dbe2cd5fa9b8a98d4414",
+      "byte_identical": false,
+      "transformation": "fixed duplicated word typo in validate_defect_map_compatibility() docstring and ValueError text; zero algorithmic changes"
+    },
+    {
+      "released_path": "src/qec_lib/detector_completeness_gate.py",
+      "original_sha256": "7747f947ce54a9d30dfe12683aca43225eeee101851f38dc68cf91814d51d721",
+      "released_sha256": "280e9ce6803651858f97ea49ff74f22f39b0239820a8e1fc7635d9b182b01190",
+      "byte_identical": false,
+      "transformation": "removed internal issue label from module docstring; AST-verified zero executable logic changes"
+    },
+    {
+      "released_path": "src/qec_lib/fair_verifier.py",
+      "original_sha256": "8b8470d709eeb17fd48064cb6cc1f092f08ab7be5f1d0ce1bb4938a32306a1ad",
+      "released_sha256": "6bc5def87065eaf220528c8cdfbcfd32cc1d2e2afde07f82a458b6ad7df6adb3",
+      "byte_identical": false,
+      "transformation": "removed internal issue labels from docstrings and comments; AST-verified zero executable logic changes"
+    },
+    {
+      "released_path": "src/qec_lib/fast_scoring.py",
+      "original_sha256": "375419c56f96c6f23f3dc978aee85da733d4b305b325f4570e6eebd0972199a2",
+      "released_sha256": "a5dbfed1d1ff53cc84484cee7741a7805861b7a1e8ab1b09b9513379ff139773",
+      "byte_identical": false,
+      "transformation": "removed internal issue label from docstring, comment, and failure message string; zero verification or scoring logic changes"
+    },
+    {
+      "released_path": "src/qec_lib/primitives.py",
+      "original_sha256": "546a943efeae2a350d727b5e342ed1da99783788d6fdce2ce2a714d60518bcb8",
+      "released_sha256": "546a943efeae2a350d727b5e342ed1da99783788d6fdce2ce2a714d60518bcb8",
+      "byte_identical": true,
+      "transformation": "byte-identical helper library that v2.1 was frozen and tested with"
+    },
+    {
+      "released_path": "results/v2_1_vs_acid/raw_results.json",
+      "original_sha256": "03ed671a8386e78ea9c413dc827b6a366dce5961b811cadbbc7a9e7750f4c24f",
+      "released_sha256": "f26852ce6e3100637153c118318477909aff0e01d319d0e0b8ba400e0b510b21",
+      "byte_identical": false,
+      "transformation": "replaced 82 VM/container hostname values with neutral labels ('gcp-n2-highcpu-32' / 'laptop'); all numerical fields untouched. The block map_outcomes was carried over from December 13 by the cloud package and describes family_C and ACID, not v2.1"
+    },
+    {
+      "released_path": "results/v2_1_vs_acid/sinter_results.csv",
+      "original_sha256": null,
+      "released_sha256": "12f2b76754c8a3323d5db4e722de3654c31e3bfba96c94c3c26acffd3f362b02",
+      "byte_identical": false,
+      "transformation": "exported from raw_results.json with r8_summarize.write_sinter_csv"
+    },
+    {
+      "released_path": "results/v2_1_vs_family_C/results.json",
+      "original_sha256": "b332e7a85d729c316ab0465b3a7aec632f868f7259fd0301d9c340dc7890ca77",
+      "released_sha256": "b332e7a85d729c316ab0465b3a7aec632f868f7259fd0301d9c340dc7890ca77",
+      "byte_identical": true,
+      "transformation": "byte-identical"
+    },
+    {
+      "released_path": "results/v2_1_vs_family_C/maps.json",
+      "original_sha256": "7952c57ae168ec8673cf14846f2222f6175dbbd6c64c587fc1c541f883ab4eb8",
+      "released_sha256": "7952c57ae168ec8673cf14846f2222f6175dbbd6c64c587fc1c541f883ab4eb8",
+      "byte_identical": true,
+      "transformation": "byte-identical"
+    },
+    {
+      "released_path": "results/v2_1_vs_family_C/frozen.json",
+      "original_sha256": "2110143b9dfd9e1cc65bca464a95e03a21f814af48cb888757431f5484420ed6",
+      "released_sha256": "2110143b9dfd9e1cc65bca464a95e03a21f814af48cb888757431f5484420ed6",
+      "byte_identical": true,
+      "transformation": "byte-identical"
+    }
+  ]
+}

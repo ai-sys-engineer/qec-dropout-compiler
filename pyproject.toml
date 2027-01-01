@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qec-dropout-compiler"
+version = "0.1.0"
+description = "Independent ancilla-free check-redundancy dropout compiler for Bivariate Bicycle / qLDPC quantum error-correcting codes."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+authors = [{ name = "ai-sys-engineer" }]
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "stim>=1.14",
+    "ortools>=9.10",
+    "pymatching>=2.2",
+    "ldpc>=2.3",
+]
+
+[project.optional-dependencies]
+eval = [
+    "sinter>=1.14",
+    "relay-bp>=0.3.0",
+    # Exact R8 cloud evaluation also used the PyPI nightly build
+    # tesseract-decoder==0.1.1.dev20261117025421 (see requirements.txt).
+]
+dev = [
+    "pytest>=8.0",
+]
+plots = [
+    "matplotlib>=3.8",
+]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+packages = ["qec_lib"]
+py-modules = [
+    "bench_generators",
+    "circuit_conventions",
+    "codes",
+    "compiler",
+    "compiler_v2_1",
+    "detector_completeness_gate",
+    "fair_verifier",
+    "r8_common",
+    "r8_summarize",
+    "verifier",
+]
+
+[tool.setuptools.package-data]
+qec_lib = ["base_partitions.json"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

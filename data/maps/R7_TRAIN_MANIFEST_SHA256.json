@@ -1,0 +1,16 @@
+{
+  "seed": 20261126,
+  "spec": "(private dev spec) PROBE1_QEC_CHIP_SPEC_2026-11-26.md",
+  "counts": {
+    "bb144_train.json": 10,
+    "r7_blind/bb144_r7.json": 20,
+    "surface_d7_train.json": 8,
+    "r7_blind/surface_d7_r7.json": 16
+  },
+  "sha256": {
+    "bb144_train.json": "7164ee63a91f267bbcf5fac9a56ddd7765416187c16a9fb4b472fccb65ae7b3e",
+    "r7_blind/bb144_r7.json": "4be48ee18f9d066a7de140190f2c768b0d9488c4b1ebd3bd131898c8a7d6b877",
+    "surface_d7_train.json": "29d08c789675a84c1c3e9d91019e797301691294b0a0e9ed38a9cde99b592871",
+    "r7_blind/surface_d7_r7.json": "191c8bf366b5c485f75a325ed63f8ed97034ec2b386a77adcd57175cce875ba6"
+  }
+}

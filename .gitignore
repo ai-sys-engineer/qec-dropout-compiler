@@ -1,0 +1,33 @@
+# --- Local external benchmark outputs (see REPRODUCING_BENCHMARKS.md) ---
+benchmarks/*.json
+*acid*.stim
+
+# --- Python / build / tests ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Secrets, logs, OS/editor artifacts ---
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.log
+*.tar.gz
+*.tgz
+*.zip
+*.whl
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+.vscode/
+.idea/

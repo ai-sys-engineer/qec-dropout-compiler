@@ -1,0 +1,414 @@
+[
+  {
+    "map_id": "bb144_r7_00",
+    "split": "r7_blind",
+    "benchmark": "bb144_hex",
+    "regime": "0q1c",
+    "n_dead_qubits": 0,
+    "n_dead_couplers": 1,
+    "clustered": false,
+    "boundary": false,
+    "dead_qubits": [],
+    "dead_couplers": [
+      [
+        42,
+        45
+      ]
+    ]
+  },
+  {
+    "map_id": "bb144_r7_01",
+    "split": "r7_blind",
+    "benchmark": "bb144_hex",
+    "regime": "0q1c",
+    "n_dead_qubits": 0,
+    "n_dead_couplers": 1,
+    "clustered": false,
+    "boundary": false,
+    "dead_qubits": [],
+    "dead_couplers": [
+      [
+        20,
+        103
+      ]
+    ]
+  },
+  {
+    "map_id": "bb144_r7_02",
+    "split": "r7_blind",
+    "benchmark": "bb144_hex",
+    "regime": "1q0c",
+    "n_dead_qubits": 1,
+    "n_dead_couplers": 0,
+    "clustered": false,
+    "boundary": false,
+    "dead_qubits": [
+      126
+    ],
+    "dead_couplers": []
+  },
+  {
+    "map_id": "bb144_r7_03",
+    "split": "r7_blind",
+    "benchmark": "bb144_hex",
+    "regime": "1q0c",
+    "n_dead_qubits": 1,
+    "n_dead_couplers": 0,
+    "clustered": false,
+    "boundary": false,
+    "dead_qubits": [
+      19
+    ],
+    "dead_couplers": []
+  },
+  {
+    "map_id": "bb144_r7_04",
+    "split": "r7_blind",
+    "benchmark": "bb144_hex",
+    "regime": "1q1c",
+    "n_dead_qubits": 1,
+    "n_dead_couplers": 1,
+    "clustered": false,
+    "boundary": false,
+    "dead_qubits": [
+      60
+    ],
+    "dead_couplers": [
+      [
+        102,
+        105
+      ]
+    ]
+  },
+  {
+    "map_id": "bb144_r7_05",
+    "split": "r7_blind",
+    "benchmark": "bb144_hex",
+    "regime": "1q1c_clustered",
+    "n_dead_qubits": 1,
+    "n_dead_couplers": 1,
+    "clustered": true,
+    "boundary": false,
+    "dead_qubits": [
+      27
+    ],
+    "dead_couplers": [
+      [
+        25,
+        36
+      ]
+    ]
+  },
+  {
+    "map_id": "bb144_r7_06",
+    "split": "r7_blind",
+    "benchmark": "bb144_hex",
+    "regime": "2q2c",
+    "n_dead_qubits": 2,
+    "n_dead_couplers": 2,
+    "clustered": false,
+    "boundary": false,
+    "dead_qubits": [
+      65,
+      101
+    ],
+    "dead_couplers": [
+      [
+        41,
+        72
+      ],
+      [
+        67,
+        128
+      ]
+    ]
+  },
+  {
+    "map_id": "bb144_r7_07",
+    "split": "r7_blind",
+    "benchmark": "bb144_hex",
+    "regime": "2q2c_clustered",
+    "n_dead_qubits": 2,
+    "n_dead_couplers": 2,
+    "clustered": true,
+    "boundary": false,
+    "dead_qubits": [
+      5,
+      66
+    ],
+    "dead_couplers": [
+      [
+        23,
+        34
+      ],
+      [
+        35,
+        52
+      ]
+    ]
+  },
+  {
+    "map_id": "bb144_r7_08",
+    "split": "r7_blind",
+    "benchmark": "bb144_hex",
+    "regime": "3q3c",
+    "n_dead_qubits": 3,
+    "n_dead_couplers": 3,
+    "clustered": false,
+    "boundary": false,
+    "dead_qubits": [
+      7,
+      45,
+      117
+    ],
+    "dead_couplers": [
+      [
+        13,
+        74
+      ],
+      [
+        19,
+        30
+      ],
+      [
+        39,
+        82
+      ]
+    ]
+  },
+  {
+    "map_id": "bb144_r7_09",
+    "split": "r7_blind",
+    "benchmark": "bb144_hex",
+    "regime": "3q3c_clustered",
+    "n_dead_qubits": 3,
+    "n_dead_couplers": 3,
+    "clustered": true,
+    "boundary": false,
+    "dead_qubits": [
+      13,
+      34,
+      74
+    ],
+    "dead_couplers": [
+      [
+        47,
+        96
+      ],
+      [
+        54,
+        57
+      ],
+      [
+        65,
+        96
+      ]
+    ]
+  },
+  {
+    "map_id": "bb144_r7_10",
+    "split": "r7_blind",
+    "benchmark": "bb144_deg5",
+    "regime": "0q1c",
+    "n_dead_qubits": 0,
+    "n_dead_couplers": 1,
+    "clustered": false,
+    "boundary": false,
+    "dead_qubits": [],
+    "dead_couplers": [
+      [
+        67,
+        98
+      ]
+    ]
+  },
+  {
+    "map_id": "bb144_r7_11",
+    "split": "r7_blind",
+    "benchmark": "bb144_deg5",
+    "regime": "0q1c",
+    "n_dead_qubits": 0,
+    "n_dead_couplers": 1,
+    "clustered": false,
+    "boundary": false,
+    "dead_qubits": [],
+    "dead_couplers": [
+      [
+        109,
+        120
+      ]
+    ]
+  },
+  {
+    "map_id": "bb144_r7_12",
+    "split": "r7_blind",
+    "benchmark": "bb144_deg5",
+    "regime": "1q0c",
+    "n_dead_qubits": 1,
+    "n_dead_couplers": 0,
+    "clustered": false,
+    "boundary": false,
+    "dead_qubits": [
+      115
+    ],
+    "dead_couplers": []
+  },
+  {
+    "map_id": "bb144_r7_13",
+    "split": "r7_blind",
+    "benchmark": "bb144_deg5",
+    "regime": "1q0c",
+    "n_dead_qubits": 1,
+    "n_dead_couplers": 0,
+    "clustered": false,
+    "boundary": false,
+    "dead_qubits": [
+      110
+    ],
+    "dead_couplers": []
+  },
+  {
+    "map_id": "bb144_r7_14",
+    "split": "r7_blind",
+    "benchmark": "bb144_deg5",
+    "regime": "1q1c",
+    "n_dead_qubits": 1,
+    "n_dead_couplers": 1,
+    "clustered": false,
+    "boundary": false,
+    "dead_qubits": [
+      23
+    ],
+    "dead_couplers": [
+      [
+        76,
+        79
+      ]
+    ]
+  },
+  {
+    "map_id": "bb144_r7_15",
+    "split": "r7_blind",
+    "benchmark": "bb144_deg5",
+    "regime": "1q1c_clustered",
+    "n_dead_qubits": 1,
+    "n_dead_couplers": 1,
+    "clustered": true,
+    "boundary": false,
+    "dead_qubits": [
+      134
+    ],
+    "dead_couplers": [
+      [
+        2,
+        135
+      ]
+    ]
+  },
+  {
+    "map_id": "bb144_r7_16",
+    "split": "r7_blind",
+    "benchmark": "bb144_deg5",
+    "regime": "2q2c",
+    "n_dead_qubits": 2,
+    "n_dead_couplers": 2,
+    "clustered": false,
+    "boundary": false,
+    "dead_qubits": [
+      34,
+      126
+    ],
+    "dead_couplers": [
+      [
+        110,
+        111
+      ],
+      [
+        124,
+        127
+      ]
+    ]
+  },
+  {
+    "map_id": "bb144_r7_17",
+    "split": "r7_blind",
+    "benchmark": "bb144_deg5",
+    "regime": "2q2c_clustered",
+    "n_dead_qubits": 2,
+    "n_dead_couplers": 2,
+    "clustered": true,
+    "boundary": false,
+    "dead_qubits": [
+      10,
+      143
+    ],
+    "dead_couplers": [
+      [
+        8,
+        11
+      ],
+      [
+        11,
+        22
+      ]
+    ]
+  },
+  {
+    "map_id": "bb144_r7_18",
+    "split": "r7_blind",
+    "benchmark": "bb144_deg5",
+    "regime": "3q3c",
+    "n_dead_qubits": 3,
+    "n_dead_couplers": 3,
+    "clustered": false,
+    "boundary": false,
+    "dead_qubits": [
+      71,
+      107,
+      127
+    ],
+    "dead_couplers": [
+      [
+        15,
+        44
+      ],
+      [
+        85,
+        114
+      ],
+      [
+        136,
+        137
+      ]
+    ]
+  },
+  {
+    "map_id": "bb144_r7_19",
+    "split": "r7_blind",
+    "benchmark": "bb144_deg5",
+    "regime": "3q3c_clustered",
+    "n_dead_qubits": 3,
+    "n_dead_couplers": 3,
+    "clustered": true,
+    "boundary": false,
+    "dead_qubits": [
+      109,
+      127,
+      138
+    ],
+    "dead_couplers": [
+      [
+        6,
+        139
+      ],
+      [
+        103,
+        120
+      ],
+      [
+        118,
+        119
+      ]
+    ]
+  }
+]

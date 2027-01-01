@@ -1,0 +1,24 @@
+# Core clean-room compiler, verifier, and standalone test dependencies (all MIT / Apache-2.0 / BSD-3-Clause)
+numpy>=1.26
+scipy>=1.11
+stim==1.16.0
+ortools>=9.10
+pymatching==2.4.0
+ldpc==2.4.1
+pytest>=8.0
+
+# Optional R8 cloud-evaluation decoders (exact versions pinned during evaluation):
+#   stim==1.16.0
+#   numpy==2.5.5
+#   scipy==1.18.1
+#   PyMatching==2.4.0
+#   ldpc==2.4.1
+#   sinter==1.16.0
+#   relay-bp==0.3.0
+#   tesseract-decoder==0.1.1.dev20261117025421
+#
+# Note on tesseract-decoder:
+#   The R8 runs used PyPI nightly wheel `tesseract-decoder==0.1.1.dev20261117025421`.
+#   Nightly wheels can eventually be rotated off PyPI; if that exact dev version is no longer
+#   hosted, install the latest release of `tesseract-decoder` (Apache-2.0) or build from source.
+#   Exact distance certification additionally used `tropidist` (MIT, commit `6dfdc653ae4e`).

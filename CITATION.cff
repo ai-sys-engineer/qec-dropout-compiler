@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark data, please cite this repository."
+type: software
+title: "qec-dropout-compiler: Ancilla-Free Check-Redundancy Dropout Compiler for Bivariate Bicycle / qLDPC Codes"
+version: "0.1.0"
+license: MIT
+repository-code: "https://github.com/ai-sys-engineer/qec-dropout-compiler"
+authors:
+  - alias: "ai-sys-engineer"
+keywords:
+  - quantum error correction
+  - qLDPC
+  - bivariate bicycle codes
+  - hardware dropouts
+  - circuit compilation
+  - middle-out compilation
+  - stim

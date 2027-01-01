@@ -1,0 +1,1909 @@
+{
+ "created_utc": "2026-12-16T19:35:55Z",
+ "fair_verifier_b42_sha256": "523af7722f295f2585cee285aa12edb48c230dae36517b304e44dcc4578748ff",
+ "elapsed_seconds": 1027.74,
+ "workers": 2,
+ "time_limit_s": 600.0,
+ "include_acid_wrapped_uniform": false,
+ "total_items": 80,
+ "replay_failures": [],
+ "all_exact": true,
+ "scoreboards": {
+  "si1000_z": {
+   "wins_fc": 10,
+   "ties": 9,
+   "losses_fc": 1,
+   "n_exact_paired": 20
+  },
+  "si1000_x": {
+   "wins_fc": 4,
+   "ties": 14,
+   "losses_fc": 2,
+   "n_exact_paired": 20
+  }
+ },
+ "diffs_vs_pre_b42": [
+  {
+   "track_mode": "si1000_z",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_14",
+   "old": [
+    2,
+    2
+   ],
+   "new": [
+    6,
+    6
+   ],
+   "old_exact": true,
+   "new_exact": true
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_02",
+   "old": [
+    5,
+    5
+   ],
+   "new": [
+    6,
+    6
+   ],
+   "old_exact": true,
+   "new_exact": true
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_03",
+   "old": [
+    5,
+    5
+   ],
+   "new": [
+    6,
+    6
+   ],
+   "old_exact": true,
+   "new_exact": true
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_04",
+   "old": [
+    5,
+    5
+   ],
+   "new": [
+    6,
+    6
+   ],
+   "old_exact": true,
+   "new_exact": true
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_05",
+   "old": [
+    5,
+    5
+   ],
+   "new": [
+    6,
+    6
+   ],
+   "old_exact": true,
+   "new_exact": true
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_07",
+   "old": [
+    5,
+    5
+   ],
+   "new": [
+    6,
+    6
+   ],
+   "old_exact": true,
+   "new_exact": true
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_09",
+   "old": [
+    5,
+    5
+   ],
+   "new": [
+    6,
+    6
+   ],
+   "old_exact": true,
+   "new_exact": true
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_17",
+   "old": [
+    5,
+    5
+   ],
+   "new": [
+    6,
+    6
+   ],
+   "old_exact": true,
+   "new_exact": true
+  }
+ ],
+ "rows": [
+  {
+   "track_mode": "si1000_z",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_00",
+   "circuit_sha256": "34d0653d2531c05e6fb79a1c0b22cf8b6e18e62805a379ce25d99f9af45676df",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 14.413,
+   "max_rss_mb_t1": 114.0,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 14.413
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_01",
+   "circuit_sha256": "41f8d365df31e27fc585aab2d4832a99f8ae4ea2b564858e1fd262cf7af9cc71",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 14.377,
+   "max_rss_mb_t1": 114.1,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 14.377
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_02",
+   "circuit_sha256": "bf1636a643f48fcbf95b694862c7562dc2d50fa640282792c8c2824f12c7867a",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 12.81,
+   "max_rss_mb_t1": 133.0,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 12.81
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_03",
+   "circuit_sha256": "6c9e03fc32b561ffa1df375cc1e6f0a70c9db20ae7b0f22a7e2d856479b36ba9",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 12.916,
+   "max_rss_mb_t1": 133.1,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 12.916
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_04",
+   "circuit_sha256": "72e1b4b5f27ec5676217a86a2bd8d0b9cd4e7fc71210659ae8fb092cc057e9da",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 14.461,
+   "max_rss_mb_t1": 136.5,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 14.461
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_05",
+   "circuit_sha256": "d6debb5f845e843ea0f539767238c190971c3bf01dc937c8362e432b5806d6ec",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 14.307,
+   "max_rss_mb_t1": 135.8,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 14.307
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_06",
+   "circuit_sha256": "2a62a179c427a8c2886c6e6ecaa8ec8848646b87927969b39aad7c9f59ec1ef4",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 5.688,
+   "max_rss_mb_t1": 134.5,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 5.688
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_07",
+   "circuit_sha256": "dab5359be5fa8b0fe76b751c2d172bb16bf8501d905538f4abec79d32210ccce",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 15.505,
+   "max_rss_mb_t1": 137.5,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 15.505
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_08",
+   "circuit_sha256": "3a2a51c7005e0b292feabbd2fa99af6832d656b832bd9334c3b1f2ed81d88ee3",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 15.923,
+   "max_rss_mb_t1": 661.4,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 15.923
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_09",
+   "circuit_sha256": "a21a92324248670837edb4b79fb0c98e3c6a3111664f1873a8f2688865c74d4e",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 26.976,
+   "max_rss_mb_t1": 666.4,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 26.976
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_10",
+   "circuit_sha256": "6137c85317519d2b0c6bafaf8122b1f7401f88f8fdc08ef5358e93e86e8062fe",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 15.694,
+   "max_rss_mb_t1": 132.0,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 15.694
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_11",
+   "circuit_sha256": "8ae48c00b361aa10b30b33d392e0ca942da5a941e32e7101c37006161e26dbd0",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 12.389,
+   "max_rss_mb_t1": 133.8,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 12.389
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_12",
+   "circuit_sha256": "a7135710cca29f09db269f5a107bb8fb52791dc10c758e0d782c377b0592ea90",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 13.454,
+   "max_rss_mb_t1": 133.4,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 13.454
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_13",
+   "circuit_sha256": "d6acf3e7aa8c9be47e78ab065a2759f2e6daadc77e7fcd9dc95eadf564b73dd9",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 13.428,
+   "max_rss_mb_t1": 133.7,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 13.428
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_14",
+   "circuit_sha256": "4b8e4a8d0137ed0346cd81f0a326267c46472a57d5ce6c8d52b784bdc21051bd",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 11.99,
+   "max_rss_mb_t1": 132.0,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 11.99
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_15",
+   "circuit_sha256": "eea001d6a3ef0aaba86e5037b221290425fac0e121d7b18d9049b074f5e487dc",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 12.566,
+   "max_rss_mb_t1": 136.6,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 12.566
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_16",
+   "circuit_sha256": "ad8bf02b7ba0d0633773dc753da30e833df414602fe518533a14f2d5bb7377ee",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 21.42,
+   "max_rss_mb_t1": 666.2,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 21.42
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_17",
+   "circuit_sha256": "6bbf0962da69e5c4c71cfcbbf712eeb855bc8c1782e4d20658f15e2c97a762d3",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 13.847,
+   "max_rss_mb_t1": 132.8,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 13.847
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_18",
+   "circuit_sha256": "ad4e2b833dd582d46336ea76c93770721ea1ae654825bb199f08c88e7f77939a",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 24.308,
+   "max_rss_mb_t1": 665.9,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 24.308
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_19",
+   "circuit_sha256": "eb18bbb16f7d868779b2c560861644c472b3277bda13021d263b46bfb69c1af5",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 19.787,
+   "max_rss_mb_t1": 666.6,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 19.787
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_00",
+   "circuit_sha256": "aba2a2877fecf0a47beae54867740a5a48c68dd5cef202b032987f2eacf9f983",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 21.82,
+   "max_rss_mb_t1": 139.5,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 21.82
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_01",
+   "circuit_sha256": "466f1a1634ef9ab662e626a0cd96610bb3cdbdfe5eda3fcc6ed7b3c1469e455c",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 7,
+   "upper_bound": 7,
+   "total_solver_seconds_t1": 119.675,
+   "max_rss_mb_t1": 139.4,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 7,
+     "ub": 7,
+     "sec": 119.675
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_02",
+   "circuit_sha256": "3d8d04c4282def710ef2cd6eccb6fe87f88971e6bc88f538b374da7ccf507363",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 13.166,
+   "max_rss_mb_t1": 662.2,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 13.166
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_03",
+   "circuit_sha256": "2cff52a7ed23aec57c9f3e0674db2bce632b3c532ef323fec5eae24db64ade67",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 13.385,
+   "max_rss_mb_t1": 662.5,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 13.385
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_04",
+   "circuit_sha256": "ee24bc10fe8cfd4a0ada4a7e66133e2fb993383e0b26989938af3e991e160dce",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 14.261,
+   "max_rss_mb_t1": 662.3,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 14.261
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_05",
+   "circuit_sha256": "9e8f5d3c449490d533a8f1c80da309ef7df65b175ee2b506737c943dd2fd1707",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 17.309,
+   "max_rss_mb_t1": 663.9,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 17.309
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_06",
+   "circuit_sha256": "c0d1f9f1483a6d5fd1bf3abc0716e63a5c43e1de3ee1f561bdcab67653795ded",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 16.916,
+   "max_rss_mb_t1": 661.3,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 16.916
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_07",
+   "circuit_sha256": "16e147a1344fed5b2c0d77a1f0237e5d6cd623a4a2246c882c0ac55358b7a481",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 17.231,
+   "max_rss_mb_t1": 662.9,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 17.231
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_08",
+   "circuit_sha256": "eb4fe5c0060625e456036c2a67c2d305d574eef900e4c5323c41b52944472b42",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 17.809,
+   "max_rss_mb_t1": 661.8,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 17.809
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_09",
+   "circuit_sha256": "966c91251314de6065fb3ccab866b6d765a1525dcc4f550b122ac13dad805a07",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 19.455,
+   "max_rss_mb_t1": 662.7,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 19.455
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_10",
+   "circuit_sha256": "44df02276d38b38d0d40b5790bcdcccdb2a6182353657525b837672e36581e17",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 27.406,
+   "max_rss_mb_t1": 177.2,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 27.406
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_11",
+   "circuit_sha256": "22202a4af3aca0d8e5897f57a74628f8720d25a6807e04c0f3010eb5984a95c5",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 27.304,
+   "max_rss_mb_t1": 182.6,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 27.304
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_12",
+   "circuit_sha256": "7cbfb5819ea5b71fc14c050cca6d80f3dbc0ea584ce56f9f0c4d6034bbd32c7a",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 31.838,
+   "max_rss_mb_t1": 667.2,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 31.838
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_13",
+   "circuit_sha256": "61d6e4140e35520a498bbca65f244f1320e19bec6a78610ea040d656c0479330",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 25.054,
+   "max_rss_mb_t1": 667.6,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 25.054
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_14",
+   "circuit_sha256": "266d8aef7635bc18345de8a9936d24ee75a5c60452e74b7402bae91444e47a26",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 36.798,
+   "max_rss_mb_t1": 669.5,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 36.798
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_15",
+   "circuit_sha256": "184907d9771a2241fcab56ef40253b5df4bbd42f94cede71121337531c713d7f",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 32.612,
+   "max_rss_mb_t1": 668.6,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 32.612
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_16",
+   "circuit_sha256": "c800b81b7b684cf18c8b52639740f2b24d3a8a52a520e7b14b41cc8a40a0d0a0",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 23.409,
+   "max_rss_mb_t1": 665.1,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 23.409
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_17",
+   "circuit_sha256": "ac0efbb5287c1eb81a76fc50655b9c28619b38741c6aa6477414447c16f0b870",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 21.27,
+   "max_rss_mb_t1": 665.0,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 21.27
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_18",
+   "circuit_sha256": "b79ba6e5833f92c82c452301c42354f13f368c5bd5bd8457f9e1cc447417e428",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 27.432,
+   "max_rss_mb_t1": 663.5,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 27.432
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_z",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_19",
+   "circuit_sha256": "89bb23b4c8807bc7d1835818db30189bca8a119785fd5aef7fe661206c4c39df",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 18.281,
+   "max_rss_mb_t1": 662.2,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "Z": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 18.281
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_00",
+   "circuit_sha256": "34d0653d2531c05e6fb79a1c0b22cf8b6e18e62805a379ce25d99f9af45676df",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 15.983,
+   "max_rss_mb_t1": 140.0,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 15.983
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_01",
+   "circuit_sha256": "41f8d365df31e27fc585aab2d4832a99f8ae4ea2b564858e1fd262cf7af9cc71",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 14.601,
+   "max_rss_mb_t1": 139.4,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 14.601
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_02",
+   "circuit_sha256": "bf1636a643f48fcbf95b694862c7562dc2d50fa640282792c8c2824f12c7867a",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 5.945,
+   "max_rss_mb_t1": 138.6,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 5.945
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_03",
+   "circuit_sha256": "6c9e03fc32b561ffa1df375cc1e6f0a70c9db20ae7b0f22a7e2d856479b36ba9",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 7.954,
+   "max_rss_mb_t1": 138.6,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 7.954
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_04",
+   "circuit_sha256": "72e1b4b5f27ec5676217a86a2bd8d0b9cd4e7fc71210659ae8fb092cc057e9da",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 7.759,
+   "max_rss_mb_t1": 137.2,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 7.759
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_05",
+   "circuit_sha256": "d6debb5f845e843ea0f539767238c190971c3bf01dc937c8362e432b5806d6ec",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 13.84,
+   "max_rss_mb_t1": 137.2,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 13.84
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_06",
+   "circuit_sha256": "2a62a179c427a8c2886c6e6ecaa8ec8848646b87927969b39aad7c9f59ec1ef4",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 5.545,
+   "max_rss_mb_t1": 136.5,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 5.545
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_07",
+   "circuit_sha256": "dab5359be5fa8b0fe76b751c2d172bb16bf8501d905538f4abec79d32210ccce",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 5.819,
+   "max_rss_mb_t1": 136.6,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 5.819
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_08",
+   "circuit_sha256": "3a2a51c7005e0b292feabbd2fa99af6832d656b832bd9334c3b1f2ed81d88ee3",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 15.709,
+   "max_rss_mb_t1": 663.8,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 15.709
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_09",
+   "circuit_sha256": "a21a92324248670837edb4b79fb0c98e3c6a3111664f1873a8f2688865c74d4e",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 17.257,
+   "max_rss_mb_t1": 663.1,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 17.257
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_10",
+   "circuit_sha256": "6137c85317519d2b0c6bafaf8122b1f7401f88f8fdc08ef5358e93e86e8062fe",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 15.232,
+   "max_rss_mb_t1": 134.9,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 15.232
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_11",
+   "circuit_sha256": "8ae48c00b361aa10b30b33d392e0ca942da5a941e32e7101c37006161e26dbd0",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 13.846,
+   "max_rss_mb_t1": 134.5,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 13.846
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_12",
+   "circuit_sha256": "a7135710cca29f09db269f5a107bb8fb52791dc10c758e0d782c377b0592ea90",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 12.919,
+   "max_rss_mb_t1": 134.0,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 12.919
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_13",
+   "circuit_sha256": "d6acf3e7aa8c9be47e78ab065a2759f2e6daadc77e7fcd9dc95eadf564b73dd9",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 12.545,
+   "max_rss_mb_t1": 133.2,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 12.545
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_14",
+   "circuit_sha256": "4b8e4a8d0137ed0346cd81f0a326267c46472a57d5ce6c8d52b784bdc21051bd",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 13.646,
+   "max_rss_mb_t1": 134.1,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 13.646
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_15",
+   "circuit_sha256": "eea001d6a3ef0aaba86e5037b221290425fac0e121d7b18d9049b074f5e487dc",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 13.934,
+   "max_rss_mb_t1": 133.5,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 13.934
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_16",
+   "circuit_sha256": "ad8bf02b7ba0d0633773dc753da30e833df414602fe518533a14f2d5bb7377ee",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 19.975,
+   "max_rss_mb_t1": 667.2,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 19.975
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_17",
+   "circuit_sha256": "6bbf0962da69e5c4c71cfcbbf712eeb855bc8c1782e4d20658f15e2c97a762d3",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 5.469,
+   "max_rss_mb_t1": 131.6,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 5.469
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_18",
+   "circuit_sha256": "ad4e2b833dd582d46336ea76c93770721ea1ae654825bb199f08c88e7f77939a",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 22.19,
+   "max_rss_mb_t1": 666.7,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 22.19
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "family_C",
+   "map_id": "bb144_r8_19",
+   "circuit_sha256": "eb18bbb16f7d868779b2c560861644c472b3277bda13021d263b46bfb69c1af5",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 15.222,
+   "max_rss_mb_t1": 133.6,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 15.222
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_00",
+   "circuit_sha256": "aba2a2877fecf0a47beae54867740a5a48c68dd5cef202b032987f2eacf9f983",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 15.557,
+   "max_rss_mb_t1": 140.2,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 15.557
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_01",
+   "circuit_sha256": "466f1a1634ef9ab662e626a0cd96610bb3cdbdfe5eda3fcc6ed7b3c1469e455c",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 7,
+   "upper_bound": 7,
+   "total_solver_seconds_t1": 110.893,
+   "max_rss_mb_t1": 140.7,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 7,
+     "ub": 7,
+     "sec": 110.893
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_02",
+   "circuit_sha256": "3d8d04c4282def710ef2cd6eccb6fe87f88971e6bc88f538b374da7ccf507363",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 23.065,
+   "max_rss_mb_t1": 667.1,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 23.065
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_03",
+   "circuit_sha256": "2cff52a7ed23aec57c9f3e0674db2bce632b3c532ef323fec5eae24db64ade67",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 13.815,
+   "max_rss_mb_t1": 663.1,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 13.815
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_04",
+   "circuit_sha256": "ee24bc10fe8cfd4a0ada4a7e66133e2fb993383e0b26989938af3e991e160dce",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 15.256,
+   "max_rss_mb_t1": 663.7,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 15.256
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_05",
+   "circuit_sha256": "9e8f5d3c449490d533a8f1c80da309ef7df65b175ee2b506737c943dd2fd1707",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 15.009,
+   "max_rss_mb_t1": 662.6,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 15.009
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_06",
+   "circuit_sha256": "c0d1f9f1483a6d5fd1bf3abc0716e63a5c43e1de3ee1f561bdcab67653795ded",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 17.188,
+   "max_rss_mb_t1": 663.3,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 17.188
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_07",
+   "circuit_sha256": "16e147a1344fed5b2c0d77a1f0237e5d6cd623a4a2246c882c0ac55358b7a481",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 15.618,
+   "max_rss_mb_t1": 662.9,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 15.618
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_08",
+   "circuit_sha256": "eb4fe5c0060625e456036c2a67c2d305d574eef900e4c5323c41b52944472b42",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 18.615,
+   "max_rss_mb_t1": 663.5,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 18.615
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_09",
+   "circuit_sha256": "966c91251314de6065fb3ccab866b6d765a1525dcc4f550b122ac13dad805a07",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 17.403,
+   "max_rss_mb_t1": 663.2,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 17.403
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_10",
+   "circuit_sha256": "44df02276d38b38d0d40b5790bcdcccdb2a6182353657525b837672e36581e17",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 26.898,
+   "max_rss_mb_t1": 186.7,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 26.898
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_11",
+   "circuit_sha256": "22202a4af3aca0d8e5897f57a74628f8720d25a6807e04c0f3010eb5984a95c5",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 27.255,
+   "max_rss_mb_t1": 181.4,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 27.255
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_12",
+   "circuit_sha256": "7cbfb5819ea5b71fc14c050cca6d80f3dbc0ea584ce56f9f0c4d6034bbd32c7a",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 25.152,
+   "max_rss_mb_t1": 667.1,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 25.152
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_13",
+   "circuit_sha256": "61d6e4140e35520a498bbca65f244f1320e19bec6a78610ea040d656c0479330",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 30.371,
+   "max_rss_mb_t1": 667.2,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 30.371
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_14",
+   "circuit_sha256": "266d8aef7635bc18345de8a9936d24ee75a5c60452e74b7402bae91444e47a26",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 20.416,
+   "max_rss_mb_t1": 173.2,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 20.416
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_15",
+   "circuit_sha256": "184907d9771a2241fcab56ef40253b5df4bbd42f94cede71121337531c713d7f",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 6,
+   "upper_bound": 6,
+   "total_solver_seconds_t1": 18.452,
+   "max_rss_mb_t1": 172.6,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 6,
+     "ub": 6,
+     "sec": 18.452
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_16",
+   "circuit_sha256": "c800b81b7b684cf18c8b52639740f2b24d3a8a52a520e7b14b41cc8a40a0d0a0",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 21.779,
+   "max_rss_mb_t1": 665.2,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 21.779
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_17",
+   "circuit_sha256": "ac0efbb5287c1eb81a76fc50655b9c28619b38741c6aa6477414447c16f0b870",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 18.239,
+   "max_rss_mb_t1": 664.4,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 18.239
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_18",
+   "circuit_sha256": "b79ba6e5833f92c82c452301c42354f13f368c5bd5bd8457f9e1cc447417e428",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 24.375,
+   "max_rss_mb_t1": 665.1,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 24.375
+    }
+   }
+  },
+  {
+   "track_mode": "si1000_x",
+   "competitor": "acid_wrapped",
+   "map_id": "bb144_r8_19",
+   "circuit_sha256": "89bb23b4c8807bc7d1835818db30189bca8a119785fd5aef7fe661206c4c39df",
+   "exact_css_identity": true,
+   "certified_exact": true,
+   "lower_bound": 5,
+   "upper_bound": 5,
+   "total_solver_seconds_t1": 16.67,
+   "max_rss_mb_t1": 663.1,
+   "all_replays_pass": true,
+   "n_replays_passed": 1,
+   "n_replays_total": 1,
+   "sectors": {
+    "X": {
+     "lb": 5,
+     "ub": 5,
+     "sec": 16.67
+    }
+   }
+  }
+ ]
+}

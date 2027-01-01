@@ -1,0 +1,13 @@
+{
+  "seed": 20261130,
+  "spec": "(private dev spec) FAIR_REMATCH_SPEC_2026-11-30.md",
+  "status": "SEALED \u2014 DO NOT OPEN OR RUN DURING R7 FAIR REMATCH",
+  "counts": {
+    "bb144_r8.json": 20,
+    "surface_d7_r8.json": 16
+  },
+  "sha256": {
+    "bb144_r8.json": "501e96713aada23da3467733ab108791248196841a1c713c77d5ddd3d42485db",
+    "surface_d7_r8.json": "928909a06f0cf33ca2742f1d403274fae58c81ee08c01a0738db96869530c8ee"
+  }
+}
